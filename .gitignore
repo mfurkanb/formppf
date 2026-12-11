@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+.claude/
+.mcp.json
+index.yedek.html
+# Kaynak gorseller (site images/web kullaniyor)
+images/*.jpeg
